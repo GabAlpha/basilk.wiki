@@ -14,7 +14,7 @@ Windows
 ```
 
 ### Database
-the data structure is saved in the .json format. The filename changes depending on the revision of the schema. When the schema changes, basilk automatically applies the migration to the file
+the data structure is saved in the `.json` format. The filename changes depending on the revision of the schema. When the schema changes, basilk automatically applies the migration to the file
 
 Here are current revisions:
 | Filename | Version | Migration              |
