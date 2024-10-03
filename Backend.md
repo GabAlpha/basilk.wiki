@@ -26,8 +26,9 @@ Here are current revisions:
 the `config.toml` file is currently structured as follows:
 ```toml
 [ui]
-show_help = true
 # show_help = bool
+show_help = true
+# show/hide the helper footer
 ```
 other configurations will be added in the future
 
